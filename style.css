@@ -4,3 +4,6 @@
 .slot-area{display:flex;flex-wrap:wrap;gap:6px}.slot-area>div{flex:1;min-width:48px;text-align:center}.slot-area button{padding:6px}.slot-area strong{display:block;font-size:26px;padding:12px 0}.effect-text,.cube-face{background:#263e5c;padding:20px;text-align:center;font-size:32px;border-radius:12px}.cube-face strong{display:block;margin:12px}.cube-face button{font-size:16px}#timerLabel{color:#ffcc80;font-weight:bold}#statsContent p{background:#1e304b;padding:12px;border-radius:8px}
 
 .effect-reveal{animation:reveal 3s ease-out}@keyframes reveal{from{filter:blur(12px);opacity:.25}to{filter:blur(0);opacity:1}}@media(prefers-reduced-motion:reduce){.effect-reveal{animation:none}}
+
+/* Prevent double-tap zoom while preserving scrolling and pinch zoom. */
+html, body, button, #choicesContainer { touch-action: manipulation; }
